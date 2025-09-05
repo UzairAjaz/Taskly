@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(24.5deg, rgba(204, 211, 217, 1) 50%, rgba(231, 236, 239, 1) 50%);
+}
+
+.bodycontainer {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.b-r-1rem {
+    border-radius: 1rem;
+}
+
+.p-rem {
+    padding: 1.5rem
+}
+
+.taskmanagercontainer {
+    height: 70vh;
+    width: 40vw;
+    border: none;
+    box-shadow: 0 0 3rem #adadad;
+    background-color: #f5f5f5;
+    overflow: auto;
+}
+
+.addtaskcontainer {
+    background-color: white;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 1rem;
+}
+
+.taskInput {
+    width: 90%;
+    height: 3rem;
+    border: 1px solid #e9e9eb;
+    background-color: #f7f7f7;
+    border-radius: 0.3rem;
+    padding-left: 0.5rem;
+    font-size: large;
+}
+
+.inputfields {
+    display: flex;
+    justify-content: space-between;
+}
+
+.addtaskbtn {
+    background-color: #566fd4;
+    color: white;
+    border: none;
+    font-size: x-large;
+    padding: 0.3rem 1.3rem 0.5rem 1.3rem;
+    border-radius: 0.3rem;
+    margin-left: 0.5rem;
+}
+
+.prevtaskscontainer {
+    background-color: #f5f5f5;
+    overflow: auto;
+}
+
+h4 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: large;
+    margin-bottom: 0.5rem;
+}
+
+.taskdiv {
+    background-color: #ffffff;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+    border-radius: 0.3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.taskli {
+    list-style-type: none;
+    overflow: hidden;
+}
+
+.options {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.deletebtn {
+    background-color: #E53935;
+    color: white;
+    padding: 0.2rem 0.5rem 0.2rem 0.5rem;
+    font-size: large;
+    border: none;
+}
+
+.statusbar {
+    border: 1px solid black;
+    border-radius: 1rem;
+    background-color: rgb(45, 202, 45);
+    font-size: medium;
+    padding: 0.2rem 0.5rem 0.2rem 0.5rem;
+    color: white;
+    border: none;
+}
+
+.editbutton {
+    background-color: #ffc107;
+    padding-left: 0.4rem;
+    padding-right: 0.4rem;
+    color: white;
+    border: none;
+}
+
+.rounded {
+    border-radius: .25rem;
+}
